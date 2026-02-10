@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <title>Tailwind responsive project</title>
+</head>
+<body>
+
+  <header class="bg-[#FFF9F4]">
+    <!-- navbar section -->
+     <nav class="flex justify-between items-center max-w-6xl mx-auto pt-7">
+      <img class="w-72 h-10" src="./Logo, Icon/Logo.png" alt="">
+      <div class="flex list-none gap-14">
+        <li><a class="font-medium" href="#">Home</a></li>
+        <li><a class="font-medium" href="#">Product</a></li>
+        <li><a class="font-medium" href="#">About Us</a></li>
+        <li><a class="font-medium" href="#">Contact Us</a></li>
+      </div>
+     </nav>
+
+     <!-- banner section -->
+      <section class="flex flex-col-reverse md:flex-row justify-around items-start max-w-6xl mx-auto mt-5 pb-26 gap-48">
+        <div>
+          <img class="w-[430px] h-auto" src="./Photos/Group 33092.png" alt="">
+        </div>
+        <div class="w-96 self-start mt-14">
+          <h1 class="text-4xl md:text-5xl  font-semibold text-[#363958] -tracking-wider leading-13"><span class="text-[#FA804C]">NIKE REACT</span><br> INFINITY RUN 2</h1>
+          <P class="pt-3 pb-2.5 font-normal max-w-sm mx-auto md:mx-0">Lorem Ipsum is simply dummy text of the printing and typesetting industry.</P>
+          <button class="flex gap-2 px-8 py-4 bg-[#3543BC] rounded-lg mt-3 cursor-pointer">
+            <img class="w-5 h-auto" src="./Logo, Icon/shopping-cart 1.png" alt="">
+            <p class="text-amber-50 font-medium">BUY NOW</p>
+          </button>
+        </div>
+      </section>
+  </header>
+
+  <main>
+      <!-- shoe card section -->
+    <section class="max-w-6xl mx-auto">
+      <h2 class="text-4xl text-[#363958] font-semibold tracking-tighter mt-12 mb-7">CASUAL SHOES</h2>
+      <div class="flex flex-col md:flex-row justify-between items-center">
+        <div class=" w-[365px]  p-3.5 rounded-2xl shadow-lg border border-gray-100" >
+          <div class="bg-[#F1F1F1] rounded-2xl w-[334px]">
+            <img class="w-[236px] h-[280px] mb-3 mx-auto" src="./Photos/image 5.png" alt="">
+          </div>
+          <h3 class="font-bold text-2xl text-[#363958] pb-3">Nike Shoe</h3>
+          <p class="w-[298px] text-sm text-[#3E3E3E] pb-3">Experience ultimate comfort and style with these premium sneakers.</p>
+          <div class="flex justify-between items-center ">
+            <p class="text-4xl text-[#FA804C] font-bold">$234</p>
+            <button class="flex gap-2 px-8 py-4 bg-[#3543BC] rounded-lg mt-3 cursor-pointer">
+            <img class="w-5 h-auto" src="./Logo, Icon/shopping-cart 1.png" alt="">
+            <p class="text-amber-50 font-medium">BUY NOW</p>
+          </button>
+          </div>
+        </div>
+        <div class=" w-[365px]  p-3.5 rounded-2xl shadow-lg border border-gray-100" >
+           <div class="bg-[#F1F1F1] rounded-2xl w-[334px]">
+            <img class="w-[236px] h-[280px]  -rotate-[5.35deg]   mb-3 mx-auto" src="./Photos/Daco_1703273 1.png" alt="">
+           </div>
+          <h3 class="font-bold text-2xl text-[#363958] pb-3">Sneakers Skate Shoe </h3>
+          <p class="w-[298px] text-sm text-[#3E3E3E] pb-3">Durable and flexible skate shoes designed for maximum grip and daily performance.</p>
+          <div class="flex justify-between items-center ">
+            <p class="text-4xl text-[#FA804C] font-bold">$250</p>
+            <button class="flex gap-2 px-8 py-4 bg-[#3543BC] rounded-lg mt-3 cursor-pointer">
+            <img class="w-5 h-auto" src="./Logo, Icon/shopping-cart 1.png" alt="">
+            <p class="text-amber-50 font-medium">BUY NOW</p>
+          </button>
+          </div>
+        </div>
+        <div class=" w-[365px]  p-3.5 rounded-2xl shadow-lg border border-gray-100" >
+         <div class="bg-[#F1F1F1] rounded-2xl  w-[334px]">
+           <img class="w-[236px] h-[280px] mb-3 mx-auto" src="./Photos/pngegg 1.png" alt="">
+         </div>
+          <h3 class="font-bold text-2xl text-[#363958] pb-3">Sneakers Basketball shoe</h3>
+          <p class="w-[298px] text-sm text-[#3E3E3E] pb-3">High-performance basketball sneakers offering superior ankle support.</p>
+          <div class="flex justify-between items-center ">
+            <p class="text-4xl text-[#FA804C] font-bold">$264</p>
+            <button class="flex gap-2 px-8 py-4 bg-[#3543BC] rounded-lg mt-3 cursor-pointer">
+            <img class="w-5 h-auto" src="./Logo, Icon/shopping-cart 1.png" alt="">
+            <p class="text-amber-50 font-medium">BUY NOW</p>
+          </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+      <!-- formal shoe card section -->
+    <section class="max-w-6xl mx-auto">
+      <h2 class="text-4xl text-[#363958] font-semibold tracking-tighter mt-20 mb-12 ">FORMAL SHOES</h2>
+      <div class="flex flex-col md:flex-row justify-between items-center">
+        <div class=" w-[365px]  p-3.5 rounded-2xl shadow-lg border border-gray-100" >
+          <div class=" rounded-2xl w-[334px]">
+            <img class="w-[236px] h-[280px] mb-3 mx-auto" src="./Photos/Mask Group.png" alt="">
+          </div>
+          <h3 class="font-bold text-2xl text-[#363958] pb-3">Prestige High-Cut Leather </h3>
+          <p class="w-[298px] text-sm text-[#3E3E3E] pb-3">Elegant high-cut leather boots perfect for making a bold professional statement.</p>
+          <div class="flex justify-between items-center ">
+            <p class="text-4xl text-[#FA804C] font-bold">$260</p>
+            <button class="flex gap-2 px-8 py-4 bg-[#3543BC] rounded-lg mt-3 cursor-pointer">
+            <img class="w-5 h-auto" src="./Logo, Icon/shopping-cart 1.png" alt="">
+            <p class="text-amber-50 font-medium">BUY NOW</p>
+          </button>
+          </div>
+        </div>
+        <div class=" w-[365px]  p-3.5 rounded-2xl shadow-lg border border-gray-100" >
+          <div class=" rounded-2xl w-[334px]">
+            <img class="w-[236px] h-[280px] mb-3 mx-auto" src="./Photos/Rectangle 38.png" alt="">
+          </div>
+          <h3 class="font-bold text-2xl text-[#363958] pb-3">Slip-On Formal Shoe</h3>
+          <p class="w-[298px] text-sm text-[#3E3E3E] pb-3">Classic black slip-on shoes crafted from fine leather for all-day office comfort.</p>
+          <div class="flex justify-between items-center ">
+            <p class="text-4xl text-[#FA804C] font-bold">$274</p>
+            <button class="flex gap-2 px-8 py-4 bg-[#3543BC] rounded-lg mt-3 cursor-pointer">
+            <img class="w-5 h-auto" src="./Logo, Icon/shopping-cart 1.png" alt="">
+            <p class="text-amber-50 font-medium">BUY NOW</p>
+          </button>
+          </div>
+        </div>
+        <div class=" w-[365px]  p-3.5 rounded-2xl shadow-lg border border-gray-100" >
+          <div class=" rounded-2xl w-[334px]">
+            <img class="w-[236px] h-[280px] mb-3 mx-auto" src="./Photos/Rectangle 39.png" alt="">
+          </div>
+          <h3 class="font-bold text-2xl text-[#363958] pb-3">Slip-On Formal Loafer</h3>
+          <p class="w-[298px] text-sm text-[#3E3E3E] pb-3">Sophisticated brown formal loafers that blend traditional style.</p>
+          <div class="flex justify-between items-center ">
+            <p class="text-4xl text-[#FA804C] font-bold">$244</p>
+            <button class="flex gap-2 px-8 py-4 bg-[#3543BC] rounded-lg mt-3 cursor-pointer">
+            <img class="w-5 h-auto" src="./Logo, Icon/shopping-cart 1.png" alt="">
+            <p class="text-amber-50 font-medium">BUY NOW</p>
+          </button>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- service section -->
+     <section class="max-w-6xl mx-auto">
+      <div class="mt-32 mb-48 flex flex-col-reverse md:flex-row justify-between items-center  ">
+        <div>
+          <div class=" w-[490px] gap-9 flex  items-center p-6 bg-white shadow-lg rounded-2xl border border-gray-100 mb-4">
+          <img class="w-20 h-20" src="./Logo, Icon/image 12.png" alt="">
+          <div>
+            <h3 class="text-2xl font-bold tracking-tighter text-[#363958] pb-3">Find the Perfect Fit</h3>
+            <p class="text-sm text-[#3E3E3E] w-64">Everybody is different, which is why we offer styles for every body.</p>
+          </div>
+        </div>
+        <div class=" w-[490px] gap-9 flex  items-center p-5 bg-white shadow-lg rounded-2xl border border-gray-100 mb-4">
+          <img class="w-20 h-20" src="./Logo, Icon/image 13.png" alt="">
+          <div>
+            <h3 class="text-2xl font-bold tracking-tighter text-[#363958] pb-3">Free Exchanges</h3>
+            <p class="text-sm text-[#3E3E3E] w-64">One of the many reasons you can shop with peace of mind.</p>
+          </div>
+        </div>
+        <div class=" w-[490px] gap-9 flex  items-center p-5 bg-white shadow-lg rounded-2xl border border-gray-100 mb-4">
+          <img class="w-20 h-20" src="./Logo, Icon/image 14.png" alt="">
+          <div>
+            <h3 class="text-2xl font-bold tracking-tighter text-[#363958] pb-3">Contact Our Seller</h3>
+            <p class="text-sm text-[#3E3E3E] w-64">They are here to help you. That's quite literally what we pay them for.</p>
+          </div>
+        </div>
+        </div>
+        
+        <div>
+          <img class="w-[590px] h-auto" src="./Logo, Icon/XMLID 1.png" alt="">
+        </div>
+      </div>
+     </section>
+
+  </main>
+
+</body>
+</html>
